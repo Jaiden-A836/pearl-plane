@@ -1,0 +1,74 @@
+{
+  "launchyard_version": "0.1.0",
+  "pack": "default",
+  "pack_version": "0.1.0",
+  "spec": {
+    "title": "Pearl Plane",
+    "slug": "pearl-plane",
+    "genre": "utility",
+    "seed": 503127277,
+    "os_target": "all",
+    "edition": "rust-web",
+    "language": "rust",
+    "components": {
+      "core": {
+        "slot": "core",
+        "id": "batch_renamer",
+        "name": "Batch Renamer",
+        "desc": "Normalize file names with an optional prefix"
+      },
+      "pipeline": {
+        "slot": "pipeline",
+        "id": "dry_run_first",
+        "name": "Dry-Run Guard",
+        "desc": "Preview actions before applying"
+      },
+      "style": {
+        "slot": "style",
+        "id": "soft",
+        "name": "Soft Cards",
+        "desc": "Rounded cards with generous spacing",
+        "extra": {
+          "font": "system-ui, -apple-system, \"Segoe UI\", sans-serif",
+          "pad": "16px",
+          "radius": "14px",
+          "weight": "600"
+        }
+      },
+      "theme": {
+        "slot": "theme",
+        "id": "cobalt_ops",
+        "name": "Cobalt Ops",
+        "desc": "Blue on deep navy",
+        "extra": {
+          "accent": "#60A5FA",
+          "bg": "#0B1120",
+          "danger": "#FB923C",
+          "text": "#E0ECFF"
+        }
+      }
+    },
+    "params": {
+      "hue_shift": 4,
+      "name_max": 55,
+      "notes_limit": 19,
+      "poll_ticks": 4,
+      "tone_shift": 3
+    },
+    "description": "Pearl Plane is a small tool built in Rust for one job: Batch Renamer. Results go through Dry-Run Guard, and nothing on disk changes until you tick the box or pass --apply. It opens in a browser window, also works from the terminal, has no dependencies and is covered by tests."
+  },
+  "fingerprint": "264729e8eefa07965686b4a7fcdec8d4803c886e61439d05b1780f2704a4635b",
+  "files": [
+    "Cargo.toml",
+    "src/lib.rs",
+    "src/main.rs",
+    "tests/cli.rs",
+    "README.md",
+    "src/gui.rs",
+    "src/app.rs",
+    "assets/index.html",
+    "tests/gui.rs",
+    ".github/workflows/ci.yml"
+  ],
+  "throwaway": false
+}
